@@ -220,6 +220,8 @@ Aplicaciones DeFi
 Plataformas como <strong data-start="4734" data-end="4760">SmarTrip / Study Trips</strong> 
 </li>
 </ul>
+<img width="719" height="480" alt="image" src="https://github.com/user-attachments/assets/35c91df7-9fc1-4fda-8dc6-34eaedb597ad" />
+<img width="700" height="544" alt="image" src="https://github.com/user-attachments/assets/f18b3cb0-7288-4cf5-b22f-08f871cf6918" />
 <hr data-start="4767" data-end="4770">
 <h2 data-section-id="138ng31" data-start="4772" data-end="4788">9. Conclusión</h2>
 <p data-start="4790" data-end="4932">El <strong data-start="4793" data-end="4829">Stellar Consensus Protocol (SCP)</strong> representa una alternativa innovadora frente a los mecanismos tradicionales de consenso en blockchain.</p>
@@ -228,3 +230,4 @@ Plataformas como <strong data-start="4734" data-end="4760">SmarTrip / Study Trip
 <!--EndFragment-->
 </body>
 </html>
+
